@@ -1,46 +1,34 @@
 # Software Defect Classifier
 
-## Project Overview
-This project is designed to classify software defects using machine learning techniques. It leverages various data manipulation, visualization, and model tuning libraries to provide accurate predictions and insights into software reliability.
+Binary defect prediction on software metrics using autofeatselect and LightGBM.
 
-## Requirements
-This project depends on the following libraries:
-- **numpy**
-- **pandas**
-- **scikit-learn**
-- **matplotlib**
-- **seaborn**
-- **autofeatselect**: Automatically selects the best features for your model.
-- **lazypredict**: Quickly compares baseline performance of multiple machine learning models.
-- **lightgbm**: A fast, high-performance gradient boosting framework.
+![Task](https://img.shields.io/badge/Task-Binary%20Classification-20BEFF?style=flat-square) ![Model](https://img.shields.io/badge/Model-LightGBM-F7931E?style=flat-square) ![Feature Selection](https://img.shields.io/badge/Feature%20Selection-autofeatselect-3776AB?style=flat-square)
 
-In addition, refer to the `requirements.txt` file for version-specific dependencies.
+## Overview
 
-## Setup and Installation
-1. **Clone the repository:**
-   ```sh
-   git clone <repository-url>
-   ```
-2. **Navigate to the project directory:**
-   ```sh
-   cd Software-defect-classifier
-   ```
-3. **Install the required libraries:**
-   ```sh
-   pip install -r requirements.txt
-   ```
-4. **Set the runtime if needed:**
-   Refer to the `runtime.txt` file for runtime configuration.
+Applies automated feature selection (`autofeatselect`), exploratory analysis, and LightGBM modeling to software defect datasets (`jm1.csv`, `train.csv`, `test.csv`).
 
-## Troubleshooting
-- **Installation Issues:**
-  Ensure your Python version matches the one specified in `runtime.txt`.
-- **Dependency Conflicts:**
-  Consider using a virtual environment.
-- **Performance:**
-  If the model training is slow, verify that your machine has sufficient resources, and consider tuning model parameters or reducing dataset size.
-- **General:**
-  In case of unexpected errors, review the configuration files and check for any missing dependencies in `requirements.txt`.
+## Files in This Project
 
-## Conclusion 
-In this project we acheaved an accuracy of 0.79321 using the LightGBM model. This model is fast and efficient, making it ideal for large datasets. We also used LazyPredict to compare the performance of multiple models and select the best one. Finally, we used AutoFeatSelect to automatically select the best features for our model, reducing thes need for manual feature engineering.
+| File | Description |
+|---|---|
+| [`Data/jm1.csv`](./Data/jm1.csv) | Original JM1 software defect dataset |
+| [`Data/sample_submission.csv`](./Data/sample_submission.csv) | Sample submission template |
+| [`Data/test.csv`](./Data/test.csv) | Competition test set |
+| [`Data/train.csv`](./Data/train.csv) | Competition training set |
+| [`LICENSE`](./LICENSE) | License file |
+| [`Notebook/software-defect-classifier.ipynb`](./Notebook/software-defect-classifier.ipynb) | EDA, feature selection & LightGBM notebook |
+| [`README.md`](./README.md) | Project documentation |
+| [`requirements.txt`](./requirements.txt) | Python dependencies |
+| [`runtime.txt`](./runtime.txt) | Python runtime specification |
+
+## How to Run
+
+```bash
+pip install -r requirements.txt
+jupyter notebook Notebook/software-defect-classifier.ipynb
+```
+
+---
+
+[← Back to Kaggle ML/DL Notebooks](../../README.md)

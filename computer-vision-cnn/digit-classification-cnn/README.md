@@ -1,54 +1,33 @@
-# [Image Digit Classification using CNN](https://www.kaggle.com/code/hassaneskikri/image-digit-classification-using-cnn-0-993-score)
+# Handwritten Digit Classification (CNN)
 
-## Project Overview
-This project demonstrates an image digit classification system built using a Convolutional Neural Network (CNN). The system is designed to accurately classify digits from images by leveraging deep learning techniques. The project includes data preprocessing, model training, evaluation, and visualization of results to provide a comprehensive solution.
+MNIST / Kaggle Digit Recognizer classification using a Convolutional Neural Network.
 
-## Installation
+![Task](https://img.shields.io/badge/Task-Multi--class%20Classification-20BEFF?style=flat-square) ![Framework](https://img.shields.io/badge/Framework-TensorFlow%20/%20Keras-FF6F00?style=flat-square) ![Platform](https://img.shields.io/badge/Platform-Kaggle-20BEFF?style=flat-square)
 
-### Prerequisites
-- Python 3.7 or above
-- pip package installer
+## Overview
 
-### Setup Instructions
-1. Clone the repository:
-   ```
-   git clone https://github.com/SkikriHassane01/Image-Digit-Classification-using-CNN.git
-   ```
-2. Change to the project directory:
-   ```
-   cd Image-Digit-Classification-using-CNN
-   ```
-3. Install the required dependencies:
-   ```
-   pip install -r requirements.txt
-   ```
+End-to-end digit classification notebook covering dataset loading, preprocessing, train/validation splitting, and CNN modeling in TensorFlow/Keras with Matplotlib and Seaborn visualizations.
 
+## Files in This Project
 
+| File | Description |
+|---|---|
+| [`Data/note.md`](./Data/note.md) | Link to Kaggle Digit Recognizer competition data |
+| [`LICENSE`](./LICENSE) | License file |
+| [`Notebooks/image-digit-classification-using-cnn-0-993-score.ipynb`](./Notebooks/image-digit-classification-using-cnn-0-993-score.ipynb) | Digit classification CNN notebook |
+| [`README.md`](./README.md) | Project documentation |
+| [`requirements.txt`](./requirements.txt) | Python dependencies |
+| [`runtime.txt`](./runtime.txt) | Python runtime specification |
 
-### Notebook
-- A Jupyter Notebook is provided under the `Notebooks/` directory for experimentation and visualization:
-   ```
-   jupyter notebook Notebooks/image-digit-classification-using-cnn-0-993-score.ipynb
-   ```
+## How to Run
 
-## Contributing
-We welcome contributions to enhance the project. To contribute:
-1. Fork the repository.
-2. Create a new branch for your feature or bugfix:
-   ```
-   git checkout -b feature/your-feature-name
-   ```
-3. Commit your changes:
-   ```
-   git commit -m "Add feature: Describe your feature here"
-   ```
-4. Push to your fork:
-   ```
-   git push origin feature/your-feature-name
-   ```
-5. Open a pull request.
+```bash
+pip install -r requirements.txt
+jupyter notebook Notebooks/image-digit-classification-using-cnn-0-993-score.ipynb
+```
+- Dataset: [Digit Recognizer Competition Data (Kaggle)](https://www.kaggle.com/competitions/digit-recognizer/data)
+- Kaggle notebook: [image-digit-classification-using-cnn](https://www.kaggle.com/code/hassaneskikri/image-digit-classification-using-cnn-0-993-score)
 
-Please ensure your contributions adhere to the project's code style and include appropriate tests.
+---
 
-## Licensing
-This project is licensed under the terms of the [MIT License](LICENSE). By contributing, you agree that your contributions will be licensed under the MIT License.
+[← Back to Kaggle ML/DL Notebooks](../../README.md)

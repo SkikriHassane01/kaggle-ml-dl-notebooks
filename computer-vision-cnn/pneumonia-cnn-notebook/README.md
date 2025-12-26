@@ -1,54 +1,33 @@
-# [Pneumonia Detection with CNN](https://www.kaggle.com/code/hassaneskikri/pneumia-detection)
+# Pneumonia Detection from Chest X-Rays (CNN)
 
-## Project Overview
+Chest X-ray pneumonia classification notebook built with TensorFlow/Keras and OpenCV.
 
-This project implements a Convolutional Neural Network (CNN) for detecting pneumonia from chest X-ray images. The goal is to provide an efficient, accurate, and automated diagnostic tool that assists radiologists in the early detection of pneumonia.
+![Task](https://img.shields.io/badge/Task-Image%20Classification-20BEFF?style=flat-square) ![Framework](https://img.shields.io/badge/Framework-TensorFlow%20/%20Keras-FF6F00?style=flat-square) ![CV](https://img.shields.io/badge/CV-OpenCV-5C3EE8?style=flat-square)
 
-The project covers the full workflow of data preprocessing, model training, evaluation, and visualization of results. Detailed notebooks and scripts are included to demonstrate each step from data ingestion to final prediction.
+## Overview
 
-## Installation and Configuration
+Loads and preprocesses chest X-ray images for pneumonia detection, explicitly addressing training class imbalance noted in the notebook, and trains a CNN model with TensorFlow/Keras.
 
-### Prerequisites
+## Files in This Project
 
-- Python 3.7 or higher
-- pip package manager
+| File | Description |
+|---|---|
+| [`Data/note.md`](./Data/note.md) | Link to external Kaggle Chest X-Ray Pneumonia dataset |
+| [`LICENSE`](./LICENSE) | License file |
+| [`Notebooks/pneumia-detection.ipynb`](./Notebooks/pneumia-detection.ipynb) | Pneumonia detection CNN notebook |
+| [`README.md`](./README.md) | Project documentation |
+| [`requirements.txt`](./requirements.txt) | Python dependencies |
 
-### Installation Steps
+## How to Run
 
-1. **Clone the repository:**
-   ```
-    https://github.com/SkikriHassane01/Breast-Cancer-detection.git
-   ```
-2. **Change directory to the project folder:**
-   ```
-   cd Pneumonia-detection-CNN
-   ```
-3. **(Optional) Create a virtual environment:**
-   ```
-   python -m venv venv
-   source venv/bin/activate    # On Windows use: venv\Scripts\activate
-   ```
-4. **Install the required packages:**
-   ```
-   pip install -r requirements.txt
-   ```
+```bash
+pip install numpy pandas seaborn scikit-learn matplotlib opencv-python tensorflow
+jupyter notebook Notebooks/pneumia-detection.ipynb
+```
+> Note: `requirements.txt` contains a typo (`seaborne`) and omits `tensorflow`/`opencv-python`, so the command above installs the actual notebook imports.
+- Dataset: [Chest X-Ray Images (Pneumonia) — Kaggle](https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia)
+- Kaggle notebook: [pneumia-detection](https://www.kaggle.com/code/hassaneskikri/pneumia-detection)
 
-### Configuration
+---
 
-Place the necessary data for model training in the `Data/` directory. You may update configuration parameters directly in the provided Jupyter Notebook (`Notebooks/pneumia-detection.ipynb`) to suit your specific setup.
-
-
-## Contribution Guidelines
-
-Contributions are welcome. Please adhere to the following process:
-
-- Fork the repository.
-- Create a new branch for your feature or bug fix.
-- Ensure your code follows the project style guidelines and includes appropriate tests.
-- Open a pull request with a detailed description of your changes.
-
-Additional requirements for pull requests:
-
-- Code documentation and adherence to best practices.
-- Updated or new tests covering your changes.
-- A clear, descriptive commit history.
+[← Back to Kaggle ML/DL Notebooks](../../README.md)

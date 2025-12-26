@@ -1,19 +1,38 @@
-# [Dog Breed Classification using Transfer Learning](https://www.kaggle.com/code/hassaneskikri/dog-breed-classification-using-transfer-learning)
+# Dog Breed Classification (Transfer Learning + Streamlit)
 
-<p align=center>
-  <img src="https://storage.googleapis.com/kaggle-media/competitions/kaggle/3333/media/border_collies.png">
-</p>
+Multi-class dog breed classifier using transfer learning with an interactive Streamlit web app.
 
-In this exciting project, we tackle the challenge of dog breed identification using deep learning techniques. With a growing interest in fine-grained image categorization.
+![Task](https://img.shields.io/badge/Task-Transfer%20Learning-20BEFF?style=flat-square) ![Framework](https://img.shields.io/badge/Framework-TensorFlow%202.15-FF6F00?style=flat-square) ![App](https://img.shields.io/badge/App-Streamlit-FF4B4B?style=flat-square)
 
-## Project Goal:
+![Dog Breeds](https://storage.googleapis.com/kaggle-media/competitions/kaggle/3333/media/border_collies.png)
 
-The primary objective is to create a robust classifier that can accurately identify the breed of a dog from a given image. The dataset used in this project includes images from 120 different dog breeds, each with a unique set of characteristics. The challenge lies in distinguishing between these breeds, especially when the differences are subtle, making it a "ruff" problem indeed!
+## Overview
 
-## Dataset Description:
+Combines a training notebook (`tf.data` / Albumentations pipeline for augmentation, decoding, normalization, and batching) with a saved Keras model (`dogBreed.h5`) and a Streamlit app (`app.py`) for interactive image prediction.
 
-The dataset is a canine subset of the well-known ImageNet, consisting of both training and test sets of dog images. Each image is labeled with its corresponding breed, serving as the target for the classifier. The task requires leveraging the limited number of training images per breed to build a model capable of generalizing well to unseen data.
+## Files in This Project
 
-## Why This Project?
+| File | Description |
+|---|---|
+| [`LICENSE`](./LICENSE) | License file |
+| [`README.md`](./README.md) | Project documentation |
+| [`app.py`](./app.py) | Streamlit web app for dog breed inference |
+| [`dog-breed-classification-using-transfer-learning.ipynb`](./dog-breed-classification-using-transfer-learning.ipynb) | Transfer learning training notebook |
+| [`dogBreed.h5`](./dogBreed.h5) | Saved Keras model weights |
+| [`requirements.txt`](./requirements.txt) | Python dependencies |
 
-This project is an excellent way to deepen your understanding of convolutional neural networks (CNNs) and fine-tune your approach to image classification tasks. By working on this project, you'll gain hands-on experience in dealing with class imbalances, optimizing models, and improving accuracy in a real-world image recognition problem.
+## How to Run
+
+```bash
+pip install -r requirements.txt
+# Run the interactive Streamlit app
+streamlit run app.py
+
+# Or open the training notebook
+jupyter notebook dog-breed-classification-using-transfer-learning.ipynb
+```
+- Kaggle notebook: [dog-breed-classification-using-transfer-learning](https://www.kaggle.com/code/hassaneskikri/dog-breed-classification-using-transfer-learning)
+
+---
+
+[← Back to Kaggle ML/DL Notebooks](../../README.md)

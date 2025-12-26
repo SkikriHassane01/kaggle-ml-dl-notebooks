@@ -1,49 +1,38 @@
-# Obesity Risk Prediction - Kaggle Competition
+# Obesity & CVD Risk Prediction
+
+Multi-class obesity risk prediction (Kaggle Playground S4E2) using XGBoost and Optuna.
+
+![Task](https://img.shields.io/badge/Task-Multi--class%20Classification-20BEFF?style=flat-square) ![Model](https://img.shields.io/badge/Model-XGBoost-F7931E?style=flat-square) ![Tuning](https://img.shields.io/badge/Tuning-Optuna-20BEFF?style=flat-square)
+
+![Obesity Risk](https://github.com/user-attachments/assets/abd37031-a3aa-4f2e-ae8f-dd7cf7dd625d)
 
 ## Overview
-This project is part of a Kaggle competition aimed at predicting obesity risk based on various health and lifestyle factors. The dataset contains information related to individuals' physical characteristics, habits, and health conditions.
 
-The link of the kaggle notebook: [Obesity Risk Prediction](https://www.kaggle.com/code/hassaneskikri/obesity-risk-season-4-episode?scriptVersionId=161681157)
+Includes two notebooks: one focused on exploring the UCI obesity dataset (encoding binary and multi-category features) and another building an Optuna-tuned XGBoost pipeline for Kaggle Playground Series S4E2. Datasets and a generated `submission.csv` are included.
 
-[UCI obecity dataset exploration and modeling](https://www.kaggle.com/code/hassaneskikri/the-uci-obesity-dataset-exploration)
-## Dataset
-The project utilizes the following datasets:
-- `train.csv`: Training dataset provided by the Kaggle competition.
-- `test.csv`: Test dataset for making predictions.
-- `ObesityDataSet.csv`: An additional dataset with obesity-related information.
+## Files in This Project
 
-## Approach
-The workflow includes:
-1. **Data Preprocessing:**
-   - Handling missing values using `SimpleImputer`.
-   - Feature engineering and transformations.
-   
-2. **Exploratory Data Analysis (EDA):**
-   - Visualizing distributions and correlations using `seaborn` and `matplotlib`.
+| File | Description |
+|---|---|
+| [`Data/DataDesctiption.md`](./Data/DataDesctiption.md) | Dataset feature description |
+| [`Data/ObesityDataSet.csv`](./Data/ObesityDataSet.csv) | Original UCI obesity dataset |
+| [`Data/test.csv`](./Data/test.csv) | Competition test set |
+| [`Data/train.csv`](./Data/train.csv) | Competition training set |
+| [`LICENSE`](./LICENSE) | License file |
+| [`Notebooks/obesity-risk-prediction.ipynb`](./Notebooks/obesity-risk-prediction.ipynb) | XGBoost + Optuna competition notebook |
+| [`Notebooks/the-uci-obesity-dataset-exploration.ipynb`](./Notebooks/the-uci-obesity-dataset-exploration.ipynb) | UCI obesity dataset EDA & encoding notebook |
+| [`README.md`](./README.md) | Project documentation |
+| [`requirements.txt`](./requirements.txt) | Python dependencies |
+| [`submission.csv`](./submission.csv) | Generated prediction submission file |
 
-3. **Modeling:**
-   - Training models using `XGBoostClassifier`.
-   - Hyperparameter tuning with `Optuna`.
-   - Cross-validation for model evaluation.
+## How to Run
 
-4. **Predictions & Submission:**
-   - Generating predictions on the test dataset.
-   - Preparing submission files for Kaggle.
-5. **Final Accuracy:**
-![image](https://github.com/user-attachments/assets/abd37031-a3aa-4f2e-ae8f-dd7cf7dd625d)
-
-## Dependencies
-The project requires the following libraries:
-- `pandas`, `numpy`, `matplotlib`, `seaborn`
-- `scikit-learn`, `xgboost`, `optuna`
-- `tqdm` for progress tracking
-
-## Usage
-To run the notebook:
 ```bash
-pip install -r requirements.txt  # Install dependencies
+pip install -r requirements.txt
+jupyter notebook Notebooks/obesity-risk-prediction.ipynb
 ```
-and execute the Jupyter Notebook to explore the analysis step by step.
+- Kaggle notebooks: [obesity-risk-prediction](https://www.kaggle.com/code/hassaneskikri/obesity-risk-season-4-episode?scriptVersionId=161681157) · [UCI exploration](https://www.kaggle.com/code/hassaneskikri/the-uci-obesity-dataset-exploration)
 
-## Competition
-This project is part of the Kaggle **Playground Series - Season 4, Episode 2** competition. The goal is to create the best-performing model for obesity risk prediction.
+---
+
+[← Back to Kaggle ML/DL Notebooks](../../README.md)

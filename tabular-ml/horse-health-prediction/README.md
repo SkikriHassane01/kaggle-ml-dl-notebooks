@@ -1,65 +1,37 @@
-# [Horse Health Outcome Prediction](https://www.kaggle.com/code/hassaneskikri/horse-health-prediction)
+# Horse Health Prediction
 
-![](https://feedsnneeds.ca/wp/wp-content/uploads/2020/12/Maintaining-your-horses-health.png)
-## Project Overview
-This project focuses on predicting health outcomes in horses using various machine learning models. The challenge is based on the Kaggle competition "Playground Series S3E22", which aims to develop accurate predictive models for horse health conditions.
+Kaggle Playground Series S3E22 multi-class clinical outcome prediction with LightGBM.
 
-## Problem Description
-The goal is to predict horse health outcomes based on various medical and physical attributes. This is a binary classification problem where we predict whether a horse will survive or not based on the given features.
+![Task](https://img.shields.io/badge/Task-Multi--class%20Classification-20BEFF?style=flat-square) ![Model](https://img.shields.io/badge/Model-LightGBM-F7931E?style=flat-square) ![Platform](https://img.shields.io/badge/Platform-Kaggle%20S3E22-20BEFF?style=flat-square)
 
-## Models Evaluated
-We tested multiple classification models from scikit-learn and LightGBM:
-- Gradient Boosting Classifier
-- Random Forest Classifier
-- Extra Trees Classifier
-- AdaBoost Classifier
-- LightGBM Classifier
-- Ridge Classifier
-- Logistic Regression
-- Linear Discriminant Analysis
-- Support Vector Classifier (SVC)
+![Horse Health](https://feedsnneeds.ca/wp/wp-content/uploads/2020/12/Maintaining-your-horses-health.png)
 
-## Best Performing Model
-After comprehensive cross-validation, the **Gradient Boosting Classifier** achieved the best performance with an accuracy of **73.01%**.
+## Overview
 
-## Model Selection Process
-- Implemented cross-validation to ensure robust model evaluation
-- Compared multiple models using the same validation strategy
-- Selected the best performing model based on accuracy metrics
+Explores equine clinical features from the included competition and original CSV datasets and trains a LightGBM classification pipeline.
 
-## Project Structure
-```
-├── data/
-│   ├── train.csv
-│   └── test.csv
-├── requirements.txt/
-├── runtime.txt/
-├── notebooks/
-│   └── horse-health-prediction.ipynb
-└── README.md
-```
+## Files in This Project
 
-## Requirements
-```
-numpy
-pandas
-seaborn
-matplotlib
-scikit-learn
-lightgbm
-```
+| File | Description |
+|---|---|
+| [`Data/original.csv`](./Data/original.csv) | Original horse colic dataset |
+| [`Data/sample_submission.csv`](./Data/sample_submission.csv) | Sample submission template |
+| [`Data/test.csv`](./Data/test.csv) | Competition test data |
+| [`Data/train.csv`](./Data/train.csv) | Competition training data |
+| [`LICENSE`](./LICENSE) | License file |
+| [`Notebooks/horse-health-prediction.ipynb`](./Notebooks/horse-health-prediction.ipynb) | EDA & LightGBM modeling notebook |
+| [`README.md`](./README.md) | Project documentation |
+| [`requirements.txt`](./requirements.txt) | Python dependencies |
+| [`runtime.txt`](./runtime.txt) | Python runtime specification |
 
-## Usage
-1. Install the required packages:
+## How to Run
+
 ```bash
 pip install -r requirements.txt
+jupyter notebook Notebooks/horse-health-prediction.ipynb
 ```
+- Kaggle notebook: [horse-health-prediction](https://www.kaggle.com/code/hassaneskikri/horse-health-prediction)
 
-## Future Improvements
-- Feature engineering to create more informative predictors
-- Hyperparameter optimization for the Gradient Boosting Classifier
-- Ensemble methods combining multiple models
-- Deep learning approaches if more data becomes available
+---
 
-## License
-This project is licensed under the MIT License - see the LICENSE file for details.
+[← Back to Kaggle ML/DL Notebooks](../../README.md)

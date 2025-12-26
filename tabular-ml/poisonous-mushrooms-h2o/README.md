@@ -1,18 +1,32 @@
-# Binary Prediction of Poisonous Mushrooms
+# Poisonous Mushrooms Prediction (H2O)
 
-<p align="center">
-  <img src="https://www.worldatlas.com/r/w2000-h1125-q90/upload/f2/39/71/shutterstock-508167682.jpg" width="60%">
-</p>
+Binary toxicity classification notebook powered by H2O and Optuna.
 
-In this project, we tackle a classic machine learning challenge: predicting whether a mushroom is edible or poisonous based on its physical characteristics. This task is part of the 2024 Kaggle Playground Series, designed to help participants practice and refine their machine learning skills with approachable yet intriguing datasets.
+![Task](https://img.shields.io/badge/Task-Binary%20Classification-20BEFF?style=flat-square) ![Framework](https://img.shields.io/badge/Framework-H2O-F5A623?style=flat-square) ![Tuning](https://img.shields.io/badge/Tuning-Optuna-20BEFF?style=flat-square)
 
-## Project Objective:
+## Overview
 
-The primary goal is to classify mushrooms into two categories:
+Implements binary classification for predicting poisonous mushrooms using the H2O AutoML/modeling stack together with scikit-learn and Optuna. Per `Data/note.md`, the dataset (~297 MB) is not stored in Git.
 
-- Edible (e)
-- Poisonous (p)
+## Files in This Project
 
-## Data Description:
+| File | Description |
+|---|---|
+| [`Data/note.md`](./Data/note.md) | Note explaining the dataset size (~297 MB) |
+| [`LICENSE`](./LICENSE) | License file |
+| [`README.md`](./README.md) | Project documentation |
+| [`binary-prediction-of-poisonous-mushrooms.ipynb`](./binary-prediction-of-poisonous-mushrooms.ipynb) | Main H2O + Optuna classification notebook |
+| [`requirements.txt`](./requirements.txt) | Python dependencies |
+| [`runtime.txt`](./runtime.txt) | Python runtime specification |
 
-The dataset includes a mix of features that describe the mushrooms' physical characteristics. These features were generated from a deep learning model trained on the well-known UCI Mushroom dataset. While the feature distributions are similar to the original dataset, there are differences that add complexity to the challenge.
+## How to Run
+
+```bash
+pip install -r requirements.txt
+jupyter notebook binary-prediction-of-poisonous-mushrooms.ipynb
+```
+- Requires Java runtime installed for `h2o`.
+
+---
+
+[← Back to Kaggle ML/DL Notebooks](../../README.md)

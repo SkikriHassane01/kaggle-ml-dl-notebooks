@@ -1,87 +1,34 @@
-# Titanic Classification - Kaggle Competition
+# Titanic Survival Classification
+
+Two Kaggle Titanic notebooks comparing a manual scikit-learn pipeline with LazyPredict.
+
+![Task](https://img.shields.io/badge/Task-Binary%20Classification-20BEFF?style=flat-square) ![Library](https://img.shields.io/badge/Library-Scikit--learn%20/%20LazyPredict-F7931E?style=flat-square) ![Platform](https://img.shields.io/badge/Platform-Kaggle%20Titanic-20BEFF?style=flat-square)
 
 ## Overview
 
-This repository contains my work on the Titanic classification problem from Kaggle. The objective of this competition is to predict whether a passenger survived or not based on different features like age, fare, and class.
+Includes `v1` (EDA, correlation analysis, stratified splitting, scikit-learn models) and `v2` (automated baseline benchmarking with `lazypredict` and Optuna). Training and test CSV files are included.
 
-I created two versions of the notebook:
+## Files in This Project
 
-1. **Manual Model Selection:** In this version, I performed feature engineering and data preprocessing, then evaluated different models using Stratified K-Fold cross-validation.
-2. **LazyClassifier Approach:** In this version, I used the LazyClassifier library to quickly compare multiple models and identify the best-performing one.
-
-## Approach
-
-### [Version 1: Manual Model Selection](https://www.kaggle.com/code/hassaneskikri/titanic-project-version-1#Selecting-the-best-model-based-on-performance.)
-
-- Implemented a preprocessing pipeline to clean and transform the dataset.
-
-- Applied feature engineering techniques to extract meaningful information.
-
-- Evaluated different machine learning models:
-
-  - **Logistic Regression**
-  - **Random Forest Classifier**
-  - **Decision Tree Classifier**
-  - **K-Nearest Neighbors**
-  - **Linear Discriminant Analysis**
-  - **Gaussian Naive Bayes**
-  - **Support Vector Machine (SVM)**
-
-- Used **Stratified K-Fold Cross-Validation** to evaluate model performance.
-
-- Identified **RandomForestClassifier** as the best model with the best accuracy
-
-- Performed **GridSearchCV** for hyperparameter optimization, achieving a **test accuracy of 0.8507**.
-
-### [Version 2: LazyClassifier Approach](https://www.kaggle.com/code/hassaneskikri/titanic-v2-using-lazyclassifier)
-
-- Used **LazyClassifier** to automate model comparison.
-
-- Evaluated multiple classifiers based on:
-
-  - **Accuracy**
-  - **Balanced Accuracy**
-  - **ROC AUC Score**
-  - **F1 Score**
-
-- The top-performing models were:
-
-  - **RandomForestClassifier** (Accuracy: **0.86**)
-  - **XGBClassifier** (Accuracy: **0.85**)
-  - **LGBMClassifier** (Accuracy: **0.85**)
-
-- Achieved a final **test accuracy of 0.8603**.
-
-### Model Performance Summary (LazyClassifier)
-
-| Model                  | Accuracy | Balanced Accuracy | ROC AUC | F1 Score |
-| ---------------------- | -------- | ----------------- | ------- | -------- |
-| RandomForestClassifier | 0.86     | 0.82              | 0.82    | 0.86     |
-| XGBClassifier          | 0.85     | 0.82              | 0.82    | 0.85     |
-| LGBMClassifier         | 0.85     | 0.82              | 0.82    | 0.85     |
-| LogisticRegression     | 0.83     | 0.80              | 0.80    | 0.83     |
-| GaussianNB             | 0.82     | 0.80              | 0.80    | 0.82     |
-
-## Conclusion
-
-- **RandomForestClassifier** was the best model in both approaches.
-- **LazyClassifier** provided a quick and effective way to compare models
-- **GridSearchCV tuning** improved the model performance, achieving **0.8603  test accuracy**.
-- Further improvements can be made by fine-tuning hyperparameters and using ensemble methods.
+| File | Description |
+|---|---|
+| [`Data/test.csv`](./Data/test.csv) | Titanic test dataset |
+| [`Data/train.csv`](./Data/train.csv) | Titanic training dataset |
+| [`LICENSE`](./LICENSE) | License file |
+| [`Notebooks/titanic-project-version-1.ipynb`](./Notebooks/titanic-project-version-1.ipynb) | Version 1 manual ML pipeline (scikit-learn) |
+| [`Notebooks/titanic-v2-using-lazyclassifier.ipynb`](./Notebooks/titanic-v2-using-lazyclassifier.ipynb) | Version 2 notebook (LazyPredict, Optuna) |
+| [`README.md`](./README.md) | Project documentation |
+| [`requirements.txt`](./requirements.txt) | Python dependencies |
+| [`runtime.txt`](./runtime.txt) | Python runtime specification |
 
 ## How to Run
 
-1. Install the necessary dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-2. Run the Jupyter Notebook:
-   ```bash
-   jupyter notebook
-   ```
+```bash
+pip install -r requirements.txt
+jupyter notebook Notebooks/titanic-v2-using-lazyclassifier.ipynb
+```
+- Kaggle notebooks: [v1](https://www.kaggle.com/code/hassaneskikri/titanic-project-version-1#Selecting-the-best-model-based-on-performance.) · [v2](https://www.kaggle.com/code/hassaneskikri/titanic-v2-using-lazyclassifier)
 
-## Acknowledgments
+---
 
-- Kaggle Titanic Competition
-- Scikit-learn, LazyPredict, XGBoost, LightGBM
-
+[← Back to Kaggle ML/DL Notebooks](../../README.md)

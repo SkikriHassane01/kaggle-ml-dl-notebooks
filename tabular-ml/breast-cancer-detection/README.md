@@ -1,52 +1,33 @@
-# [Breast Cancer Detection Project](https://www.kaggle.com/code/hassaneskikri/breast-cancer-detection/notebook)
+# Breast Cancer Detection
 
-## Project Overview
+Binary classification workflow for breast cancer diagnosis using scikit-learn and Optuna.
 
-This project implements machine learning models for the detection and diagnosis of breast cancer based on comprehensive datasets. Multiple algorithms are evaluated, and the AdaBoost model is selected for its robust performance. Hyperparameter optimization is performed using Optuna to fine-tune the model for optimal results.
+![Task](https://img.shields.io/badge/Task-Binary%20Classification-20BEFF?style=flat-square) ![Library](https://img.shields.io/badge/Library-Scikit--learn-F7931E?style=flat-square) ![Tuning](https://img.shields.io/badge/Tuning-Optuna-20BEFF?style=flat-square)
 
-### Key Features:
-- **Multiple Algorithms**:  
-  - Logistic Regression  
-  - Decision Tree  
-  - Random Forest  
-  - Gradient Boosting  
-  - AdaBoost  
-  - Support Vector Machine  
-  - K-Nearest Neighbors
-- **Performance Metrics**: Detailed comparison of training and testing accuracies.
-- **Hyperparameter Optimization**: Uses Optuna for the AdaBoost model.
-- **End-to-End Workflow**: From data ingestion and preprocessing to model evaluation.
+## Overview
 
-## Installation Instructions
+Covers feature scaling, class imbalance inspection, outlier rationale, and classifier comparison with Optuna tuning on the included `Data/breast-cancer.csv` dataset.
 
-1. **Clone the Repository**:
-   ```bash
-   git clone https://github.com/SkikriHassane01/Breast-Cancer-detection.git
-   ```
-2. **Install Dependencies**:
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. **Dataset Setup**:
-   - Ensure the dataset (`breast-cancer.csv`) is located in the `Data/` directory.
+## Files in This Project
 
+| File | Description |
+|---|---|
+| [`Data/breast-cancer.csv`](./Data/breast-cancer.csv) | Breast cancer diagnostic dataset |
+| [`LICENSE`](./LICENSE) | License file |
+| [`Notebook/breast-cancer-detection.ipynb`](./Notebook/breast-cancer-detection.ipynb) | Main classification & hyperparameter tuning notebook |
+| [`README.md`](./README.md) | Project documentation |
+| [`requirements.txt`](./requirements.txt) | Python dependencies |
+| [`runtime.txt`](./runtime.txt) | Python runtime specification |
 
-### Model Performance Metrics
+## How to Run
 
-| Algorithm              | Train Accuracy | Test Accuracy |
-|------------------------|----------------|---------------|
-| Logistic Regression    | 0.986813       | 0.973684      |
-| Decision Tree          | 1.000000       | 0.938596      |
-| Random Forest          | 1.000000       | 0.964912      |
-| Gradient Boosting      | 0.989011       | 0.956140      |
-| AdaBoost               | 1.000000       | 0.973684      |
-| Support Vector Machine | 0.986813       | 0.973684      |
-| K-Nearest Neighbors    | 0.973626       | 0.964912      |
+```bash
+pip install numpy pandas seaborn scikit-learn optuna matplotlib
+jupyter notebook Notebook/breast-cancer-detection.ipynb
+```
+> Note: `requirements.txt` contains a typo (`seaborne`), so the command above installs `seaborn` explicitly.
+- Kaggle notebook: [breast-cancer-detection](https://www.kaggle.com/code/hassaneskikri/breast-cancer-detection/notebook)
 
-### Hyperparameter Optimization
+---
 
-- The project leverages **Optuna** to automatically search for the best hyperparameters for the AdaBoost model, ensuring optimal performance.
-
-## License Information
-
-This project is licensed under the Apach-2.0 license. For more details, refer to the `LICENSE` file.
+[← Back to Kaggle ML/DL Notebooks](../../README.md)

@@ -1,91 +1,38 @@
-# Bank Customer Churn Prediction
+# Bank Churn Binary Classification
+
+Kaggle Playground Series S4E1 churn prediction using XGBoost, LightGBM, CatBoost, and Optuna.
+
+![Task](https://img.shields.io/badge/Task-Binary%20Classification-20BEFF?style=flat-square) ![Models](https://img.shields.io/badge/Models-XGB%20/%20LGB%20/%20CatBoost-F7931E?style=flat-square) ![Tuning](https://img.shields.io/badge/Tuning-Optuna-20BEFF?style=flat-square)
 
 ## Overview
-This project focuses on predicting customer churn in a banking context as part of a Kaggle competition. Two distinct approaches were implemented to solve this binary classification problem, achieving competitive results through different methodologies.
 
-[The Notebook Version 1](https://www.kaggle.com/code/hassaneskikri/binary-classification-with-a-bank-churn-dataset-v1)
-[The Notebook Version 2](https://www.kaggle.com/code/hassaneskikri/binary-classification-with-a-bank-churn-dataset-v2)
+Two notebook iterations on the Kaggle Bank Churn dataset: `v1` focuses on EDA, data combination, and Optuna-tuned XGBoost; `v2` expands modeling to compare CatBoost, LightGBM, and XGBoost. All CSV data files are included in `Data/`.
 
-## Project Structure
+## Files in This Project
+
+| File | Description |
+|---|---|
+| [`Data/Churn_Modelling.csv`](./Data/Churn_Modelling.csv) | Original bank churn dataset |
+| [`Data/DataDesctiption.md`](./Data/DataDesctiption.md) | Feature description notes |
+| [`Data/sample_submission.csv`](./Data/sample_submission.csv) | Sample submission template |
+| [`Data/test.csv`](./Data/test.csv) | Competition test set (7.7 MB) |
+| [`Data/train.csv`](./Data/train.csv) | Competition training set (11.8 MB) |
+| [`LICENSE`](./LICENSE) | License file |
+| [`Notebooks/binary-classification-with-a-bank-churn-dataset-v1.ipynb`](./Notebooks/binary-classification-with-a-bank-churn-dataset-v1.ipynb) | Version 1 notebook (XGBoost, Optuna) |
+| [`Notebooks/binary-classification-with-a-bank-churn-dataset-v2.ipynb`](./Notebooks/binary-classification-with-a-bank-churn-dataset-v2.ipynb) | Version 2 notebook (CatBoost, LightGBM, XGBoost, Optuna) |
+| [`Notebooks/sample_submission.csv`](./Notebooks/sample_submission.csv) | Generated submission CSV (2.8 MB) |
+| [`README.md`](./README.md) | Project documentation |
+| [`requirements.txt`](./requirements.txt) | Python dependencies |
+| [`runtime.txt`](./runtime.txt) | Python runtime specification |
+
+## How to Run
+
+```bash
+pip install -r requirements.txt
+jupyter notebook Notebooks/binary-classification-with-a-bank-churn-dataset-v2.ipynb
 ```
-├── notebooks/
-│   ├── version1_traditional_approach.ipynb
-│   └── version2_pipeline_approach.ipynb
-├── requirements.txt/
-├── runtime.txt/
-├── data/
-│   ├── train.csv
-│   ├── Churn_Modeling.csv
-│   └── test.csv
+- Kaggle notebooks: [v1](https://www.kaggle.com/code/hassaneskikri/binary-classification-with-a-bank-churn-dataset-v1) · [v2](https://www.kaggle.com/code/hassaneskikri/binary-classification-with-a-bank-churn-dataset-v2)
 
-```
+---
 
-## Approaches & Results
-
-### Version 1: Traditional Approach
-The first implementation focused on manual feature engineering and model optimization:
-
-- **Data Preprocessing**:
-  - Custom cleaning techniques
-  - Feature encoding
-  - Feature scaling
-  
-- **Modeling**:
-  - Algorithm: RandomForestClassifier
-  - Hyperparameter optimization using Optuna
-  - Final Performance: 0.8832 accuracy score
-
-### Version 2: Pipeline-Based Approach
-The second version emphasized reproducibility and automation:
-
-- **Exploratory Data Analysis (EDA)**:
-  - Distribution analysis
-  - Feature correlations
-  - Missing value analysis
-  
-- **Feature Engineering Pipeline**:
-  - Automated preprocessing steps
-  - Consistent transformation between train and test sets
-  
-- **Model Evaluation**:
-  Multiple models were trained and optimized:
-  - Random Forest
-  - CatBoost
-  - LightGBM
-  - XGBoost
-  
-- **Ensemble Learning**:
-  - Implemented Voting Classifier
-  - Combined strengths of multiple models
-  - Final Performance: 0.8919 accuracy score
-
-
-## Technologies Used
-- Matplotlib
-- seaborn
-- Scikit-learn
-- Optuna
-- CatBoost
-- LightGBM
-- XGBoost
-- Pandas
-- NumPy
-
-## Getting Started
-1. Clone the repository
-2. Install required packages: `pip install -r requirements.txt`
-3. Run Jupyter notebooks in the `notebooks/` directory
-
-## Future Improvements
-- Feature selection optimization
-- Deep learning implementation
-- Cross-validation strategies
-- Hyperparameter tuning for ensemble weights
-
-## Competition Results
-This project was developed as part of a Kaggle competition, achieving competitive results through both implementations:
-- Traditional Approach: 0.8832
-- Pipeline-Based Approach: 0.8919
-
-## Author
-hassane skikri
+[← Back to Kaggle ML/DL Notebooks](../../README.md)
